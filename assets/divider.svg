@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24" role="presentation">
+<defs>
+<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#ff2a6d" stop-opacity="0"/><stop offset=".2" stop-color="#ff2a6d"/><stop offset=".8" stop-color="#05d9e8"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/></linearGradient>
+<linearGradient id="spark" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-5%" y="-200%" width="110%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+ .spark { animation: run 4s ease-in-out infinite; }
+ @keyframes run { from { transform: translateX(-200px); } to { transform: translateX(1280px); } }
+ @media (prefers-reduced-motion: reduce) { .spark { display: none; } }
+</style>
+<rect x="0" y="11" width="1280" height="2" fill="url(#line)" filter="url(#glow)"/>
+<rect class="spark" x="0" y="10" width="200" height="4" fill="url(#spark)" filter="url(#glow)"/>
+</svg>

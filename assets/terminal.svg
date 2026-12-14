@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 398" width="1280" height="398" role="img" aria-label="Terminal cycling through featured projects: BigCommunity apps, GNOME work, distribution tooling and personal projects">
+<defs><filter id="glow" x="-5%" y="-50%" width="110%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
+<clipPath id="inside"><rect x="3" y="48" width="1274" height="347"/></clipPath></defs>
+<style>
+@keyframes s0c0 { 0%,0.285% { opacity: 0; } 0.400%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0 { opacity: 0; animation: s0c0 35.04s infinite; }
+@keyframes s0c0t { 0%,0.856% { transform: translateX(0); opacity: 1; animation-timing-function: steps(18, end); } 3.938% { transform: translateX(239.4px); opacity: 1; } 4.366%,100% { transform: translateX(239.4px); opacity: 0; } }
+.s0c0t { animation: s0c0t 35.04s infinite; }
+@keyframes s0c0r0 { 0%,4.795% { opacity: 0; } 4.909%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r0 { opacity: 0; animation: s0c0r0 35.04s infinite; }
+@keyframes s0c0r1 { 0%,5.137% { opacity: 0; } 5.251%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r1 { opacity: 0; animation: s0c0r1 35.04s infinite; }
+@keyframes s0c0r2 { 0%,5.479% { opacity: 0; } 5.594%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r2 { opacity: 0; animation: s0c0r2 35.04s infinite; }
+@keyframes s0c0r3 { 0%,5.822% { opacity: 0; } 5.936%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r3 { opacity: 0; animation: s0c0r3 35.04s infinite; }
+@keyframes s0c0r4 { 0%,6.164% { opacity: 0; } 6.279%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r4 { opacity: 0; animation: s0c0r4 35.04s infinite; }
+@keyframes s0c0r5 { 0%,6.507% { opacity: 0; } 6.621%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r5 { opacity: 0; animation: s0c0r5 35.04s infinite; }
+@keyframes s0c0r6 { 0%,6.849% { opacity: 0; } 6.963%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0c0r6 { opacity: 0; animation: s0c0r6 35.04s infinite; }
+@keyframes s0p { 0%,7.192% { opacity: 0; } 7.306%,35.160% { opacity: 1; } 35.274%,100% { opacity: 0; } }
+.s0p { opacity: 0; animation: s0p 35.04s infinite; }
+@keyframes s1c0 { 0%,35.559% { opacity: 0; } 35.674%,53.253% { opacity: 1; } 53.368%,100% { opacity: 0; } }
+.s1c0 { opacity: 0; animation: s1c0 35.04s infinite; }
+@keyframes s1c0t { 0%,36.130% { transform: translateX(0); opacity: 1; animation-timing-function: steps(19, end); } 39.384% { transform: translateX(252.7px); opacity: 1; } 39.812%,100% { transform: translateX(252.7px); opacity: 0; } }
+.s1c0t { animation: s1c0t 35.04s infinite; }
+@keyframes s1c0r0 { 0%,40.240% { opacity: 0; } 40.354%,53.253% { opacity: 1; } 53.368%,100% { opacity: 0; } }
+.s1c0r0 { opacity: 0; animation: s1c0r0 35.04s infinite; }
+@keyframes s1c0r1 { 0%,40.582% { opacity: 0; } 40.696%,53.253% { opacity: 1; } 53.368%,100% { opacity: 0; } }
+.s1c0r1 { opacity: 0; animation: s1c0r1 35.04s infinite; }
+@keyframes s1c0r2 { 0%,40.925% { opacity: 0; } 41.039%,53.253% { opacity: 1; } 53.368%,100% { opacity: 0; } }
+.s1c0r2 { opacity: 0; animation: s1c0r2 35.04s infinite; }
+@keyframes s1p { 0%,41.267% { opacity: 0; } 41.381%,53.253% { opacity: 1; } 53.368%,100% { opacity: 0; } }
+.s1p { opacity: 0; animation: s1p 35.04s infinite; }
+@keyframes s2c0 { 0%,53.653% { opacity: 0; } 53.767%,69.977% { opacity: 1; } 70.091%,100% { opacity: 0; } }
+.s2c0 { opacity: 0; animation: s2c0 35.04s infinite; }
+@keyframes s2c0t { 0%,54.224% { transform: translateX(0); opacity: 1; animation-timing-function: steps(11, end); } 56.107% { transform: translateX(146.3px); opacity: 1; } 56.535%,100% { transform: translateX(146.3px); opacity: 0; } }
+.s2c0t { animation: s2c0t 35.04s infinite; }
+@keyframes s2c0r0 { 0%,56.963% { opacity: 0; } 57.078%,69.977% { opacity: 1; } 70.091%,100% { opacity: 0; } }
+.s2c0r0 { opacity: 0; animation: s2c0r0 35.04s infinite; }
+@keyframes s2c0r1 { 0%,57.306% { opacity: 0; } 57.420%,69.977% { opacity: 1; } 70.091%,100% { opacity: 0; } }
+.s2c0r1 { opacity: 0; animation: s2c0r1 35.04s infinite; }
+@keyframes s2c0r2 { 0%,57.648% { opacity: 0; } 57.763%,69.977% { opacity: 1; } 70.091%,100% { opacity: 0; } }
+.s2c0r2 { opacity: 0; animation: s2c0r2 35.04s infinite; }
+@keyframes s2p { 0%,57.991% { opacity: 0; } 58.105%,69.977% { opacity: 1; } 70.091%,100% { opacity: 0; } }
+.s2p { opacity: 0; animation: s2p 35.04s infinite; }
+@keyframes s3c0 { 0%,70.377% { opacity: 0; } 70.491%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0 { opacity: 0; animation: s3c0 35.04s infinite; }
+@keyframes s3c0t { 0%,70.947% { transform: translateX(0); opacity: 1; animation-timing-function: steps(12, end); } 73.002% { transform: translateX(159.6px); opacity: 1; } 73.430%,100% { transform: translateX(159.6px); opacity: 0; } }
+.s3c0t { animation: s3c0t 35.04s infinite; }
+@keyframes s3c0r0 { 0%,73.858% { opacity: 0; } 73.973%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r0 { opacity: 0; animation: s3c0r0 35.04s infinite; }
+@keyframes s3c0r1 { 0%,74.201% { opacity: 0; } 74.315%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r1 { opacity: 0; animation: s3c0r1 35.04s infinite; }
+@keyframes s3c0r2 { 0%,74.543% { opacity: 0; } 74.658%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r2 { opacity: 0; animation: s3c0r2 35.04s infinite; }
+@keyframes s3c0r3 { 0%,74.886% { opacity: 0; } 75.000%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r3 { opacity: 0; animation: s3c0r3 35.04s infinite; }
+@keyframes s3c0r4 { 0%,75.228% { opacity: 0; } 75.342%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r4 { opacity: 0; animation: s3c0r4 35.04s infinite; }
+@keyframes s3c0r5 { 0%,75.571% { opacity: 0; } 75.685%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3c0r5 { opacity: 0; animation: s3c0r5 35.04s infinite; }
+@keyframes s3p { 0%,75.913% { opacity: 0; } 76.027%,99.886% { opacity: 1; } 100.000%,100% { opacity: 0; } }
+.s3p { opacity: 0; animation: s3p 35.04s infinite; }
+@keyframes d0 { 0%,0.000% { fill: #3a2266; } 0.114%,35.160% { fill: #05d9e8; } 35.274%,100% { fill: #3a2266; } }
+.d0 { animation: d0 35.04s infinite; }
+@keyframes d1 { 0%,35.274% { fill: #3a2266; } 35.388%,53.253% { fill: #05d9e8; } 53.368%,100% { fill: #3a2266; } }
+.d1 { animation: d1 35.04s infinite; }
+@keyframes d2 { 0%,53.368% { fill: #3a2266; } 53.482%,69.977% { fill: #05d9e8; } 70.091%,100% { fill: #3a2266; } }
+.d2 { animation: d2 35.04s infinite; }
+@keyframes d3 { 0%,70.091% { fill: #3a2266; } 70.205%,99.886% { fill: #05d9e8; } 100.000%,100% { fill: #3a2266; } }
+.d3 { animation: d3 35.04s infinite; }
+.cur { animation: blink 1s steps(1) infinite; } @keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .cover { display: none; } .s0c0, .s0p, .s0c0r0, .s0c0r1, .s0c0r2, .s0c0r3, .s0c0r4, .s0c0r5, .s0c0r6 { opacity: 1; } .d0 { fill: #05d9e8; } }
+</style>
+<rect x="1" y="1" width="1278" height="396" rx="14" fill="#08021a"/>
+<path d="M1 47V15A14 14 0 0 1 15 1H1265A14 14 0 0 1 1279 15V47Z" fill="#1a0838"/>
+<circle cx="30" cy="24" r="7" fill="#ff2a6d"/>
+<circle cx="54" cy="24" r="7" fill="#ffcc66"/>
+<circle cx="78" cy="24" r="7" fill="#05d9e8"/>
+<text x="640.0" y="30" text-anchor="middle" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" fill="#c9a8ff">tales@biglinux: ~</text>
+<circle class="d0" cx="1178" cy="24" r="4.5" fill="#3a2266"/>
+<circle class="d1" cx="1196" cy="24" r="4.5" fill="#3a2266"/>
+<circle class="d2" cx="1214" cy="24" r="4.5" fill="#3a2266"/>
+<circle class="d3" cx="1232" cy="24" r="4.5" fill="#3a2266"/>
+<g clip-path="url(#inside)"><g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="22" filter="url(#glow)">
+<g class="s0c0"><text x="48" y="92" fill="#ff2a6d">&gt;</text><text x="74" y="92" fill="#f0f6fc" textLength="239.4" lengthAdjust="spacing">ls ~/big-comm/apps</text><g class="s0c0t cover"><rect x="74" y="66" width="247" height="34" fill="#08021a"/><rect x="74" y="72" width="13" height="24" fill="#05d9e8"/></g></g>
+<g class="s0c0r0"><text x="74" y="126" fill="#ffcc66">ashyterm/</text><text x="398" y="126" fill="#b8f6ff">GTK4 terminal with SSH session management</text><text x="1232" y="126" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s0c0r1"><text x="74" y="160" fill="#ffcc66">gitrepo/</text><text x="398" y="160" fill="#b8f6ff">publish Linux packages and build ISOs</text><text x="1232" y="160" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s0c0r2"><text x="74" y="194" fill="#ffcc66">bigiris/</text><text x="398" y="194" fill="#b8f6ff">instant image viewer and image studio</text><text x="1232" y="194" text-anchor="end" fill="#ff7ab8">rust</text></g>
+<g class="s0c0r3"><text x="74" y="228" fill="#ffcc66">ashypass/</text><text x="398" y="228" fill="#b8f6ff">private password manager</text><text x="1232" y="228" text-anchor="end" fill="#ff7ab8">rust</text></g>
+<g class="s0c0r4"><text x="74" y="262" fill="#ffcc66">biglace/</text><text x="398" y="262" fill="#b8f6ff">mesh VPN client for Headscale</text><text x="1232" y="262" text-anchor="end" fill="#ff7ab8">rust</text></g>
+<g class="s0c0r5"><text x="74" y="296" fill="#ffcc66">ashytv/</text><text x="398" y="296" fill="#b8f6ff">IPTV player for the Linux desktop</text><text x="1232" y="296" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s0c0r6"><text x="74" y="330" fill="#ffcc66">appimage-creator/</text><text x="398" y="330" fill="#b8f6ff">turns an executable into an AppImage</text><text x="1232" y="330" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s0p"><text x="48" y="364" fill="#ff2a6d">&gt;</text><rect class="cur" x="74" y="344" width="13" height="24" fill="#05d9e8"/></g>
+<g class="s1c0"><text x="48" y="92" fill="#ff2a6d">&gt;</text><text x="74" y="92" fill="#f0f6fc" textLength="252.7" lengthAdjust="spacing">ls ~/big-comm/gnome</text><g class="s1c0t cover"><rect x="74" y="66" width="261" height="34" fill="#08021a"/><rect x="74" y="72" width="13" height="24" fill="#05d9e8"/></g></g>
+<g class="s1c0r0"><text x="74" y="126" fill="#ffcc66">big-gnome-center/</text><text x="398" y="126" fill="#b8f6ff">layouts, themes and extensions in one app</text><text x="1232" y="126" text-anchor="end" fill="#ff7ab8">js</text></g>
+<g class="s1c0r1"><text x="74" y="160" fill="#ffcc66">gnome-shell-big-shot/</text><text x="398" y="160" fill="#b8f6ff">screenshots with OCR, annotation, screencast</text><text x="1232" y="160" text-anchor="end" fill="#ff7ab8">js</text></g>
+<g class="s1c0r2"><text x="74" y="194" fill="#ffcc66">comm-gnome-config/</text><text x="398" y="194" fill="#b8f6ff">the GNOME session of BigCommunity</text><text x="1232" y="194" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s1p"><text x="48" y="228" fill="#ff2a6d">&gt;</text><rect class="cur" x="74" y="208" width="13" height="24" fill="#05d9e8"/></g>
+<g class="s2c0"><text x="48" y="92" fill="#ff2a6d">&gt;</text><text x="74" y="92" fill="#f0f6fc" textLength="146.3" lengthAdjust="spacing">ls ~/distro</text><g class="s2c0t cover"><rect x="74" y="66" width="154" height="34" fill="#08021a"/><rect x="74" y="72" width="13" height="24" fill="#05d9e8"/></g></g>
+<g class="s2c0r0"><text x="74" y="126" fill="#ffcc66">big-kernel/</text><text x="398" y="126" fill="#b8f6ff">kernel.org kernel tuned for the desktop</text><text x="1232" y="126" text-anchor="end" fill="#ff7ab8">shell</text></g>
+<g class="s2c0r1"><text x="74" y="160" fill="#ffcc66">iso-profiles/</text><text x="398" y="160" fill="#b8f6ff">ISO profiles for every desktop</text><text x="1232" y="160" text-anchor="end" fill="#ff7ab8">qml</text></g>
+<g class="s2c0r2"><text x="74" y="194" fill="#ffcc66">build-package/</text><text x="398" y="194" fill="#b8f6ff">CI that builds AUR and community packages</text><text x="1232" y="194" text-anchor="end" fill="#ff7ab8">shell</text></g>
+<g class="s2p"><text x="48" y="228" fill="#ff2a6d">&gt;</text><rect class="cur" x="74" y="208" width="13" height="24" fill="#05d9e8"/></g>
+<g class="s3c0"><text x="48" y="92" fill="#ff2a6d">&gt;</text><text x="74" y="92" fill="#f0f6fc" textLength="159.6" lengthAdjust="spacing">ls ~/talesam</text><g class="s3c0t cover"><rect x="74" y="66" width="168" height="34" fill="#08021a"/><rect x="74" y="72" width="13" height="24" fill="#05d9e8"/></g></g>
+<g class="s3c0r0"><text x="74" y="126" fill="#ffcc66">jellyashy-desktop/</text><text x="398" y="126" fill="#b8f6ff">Jellyfin on the desktop, played by mpv</text><text x="1232" y="126" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s3c0r1"><text x="74" y="160" fill="#ffcc66">jellyfix/</text><text x="398" y="160" fill="#b8f6ff">organizes Jellyfin media libraries</text><text x="1232" y="160" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s3c0r2"><text x="74" y="194" fill="#ffcc66">JellyBeam/</text><text x="398" y="194" fill="#b8f6ff">installs Jellyfin on Tizen TVs</text><text x="1232" y="194" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s3c0r3"><text x="74" y="228" fill="#ffcc66">Obscure-Desktop/</text><text x="398" y="228" fill="#b8f6ff">Xray-core client in GTK4</text><text x="1232" y="228" text-anchor="end" fill="#ff7ab8">rust</text></g>
+<g class="s3c0r4"><text x="74" y="262" fill="#ffcc66">optimize_android_tv/</text><text x="398" y="262" fill="#b8f6ff">tunes TCL and Mi Box Android TVs</text><text x="1232" y="262" text-anchor="end" fill="#ff7ab8">shell</text></g>
+<g class="s3c0r5"><text x="74" y="296" fill="#ffcc66">BTRFSGuard/</text><text x="398" y="296" fill="#b8f6ff">BTRFS balance with monitoring and reports</text><text x="1232" y="296" text-anchor="end" fill="#ff7ab8">python</text></g>
+<g class="s3p"><text x="48" y="330" fill="#ff2a6d">&gt;</text><rect class="cur" x="74" y="310" width="13" height="24" fill="#05d9e8"/></g>
+</g>
+<rect x="2" y="48" width="1276" height="348" fill="url(#scan)"/></g>
+<rect x="1" y="1" width="1278" height="396" rx="14" fill="none" stroke="#05d9e8" stroke-opacity=".55" stroke-width="2"/></svg>
